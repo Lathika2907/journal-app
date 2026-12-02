@@ -1,7 +1,22 @@
 [
-    {"date": "2026-01-01", "text": "Started the year with a long walk and felt great.", "mood": "Happy", "habits": ["walked", "read"]},
-    {"date": "2026-01-02", "text": "Busy day at work, felt a bit overwhelmed.", "mood": "Stressed", "habits": ["worked"]},
-    {"date": "2026-01-03", "text": "Slept in and had a quiet, ordinary day.", "mood": "Normal", "habits": ["cooked", "read"]},
-    {"date": "2026-01-04", "text": "Tried a new recipe and it turned out amazing.", "mood": "Excited", "habits": ["cooked", "exercised"]},
-    {"date": "2026-01-05", "text": "Long commute left me exhausted.", "mood": "Tired", "habits": ["studied"]}
+    {"date": "2026-11-01", "text": "New month, so I cleaned my study table and made a plan for the next few weeks. Mom made hot idli and chutney for breakfast, which set the mood for the day.", "mood": "Happy", "habits": ["cleaned my room", "planned my week"]},
+    {"date": "2026-11-02", "text": "Heavy rain started in the evening and the bus was so crowded that I stood the whole way home. Reached home completely drained.", "mood": "Tired", "habits": ["studied"]},
+    {"date": "2026-11-03", "text": "It kept drizzling all day, so I stayed in with a hot filter coffee and finished a chapter I had been putting off.", "mood": "Normal", "habits": ["studied", "read"]},
+    {"date": "2026-11-04", "text": "Internal test is next week and I haven't touched half the syllabus. Tried to study but my mind kept wandering.", "mood": "Stressed", "habits": ["studied", "skipped lunch"]},
+    {"date": "2026-11-05", "text": "Power cut for three hours in the afternoon. Used the time to finally call my grandmother, and we talked for ages.", "mood": "Happy", "habits": ["called family", "read"]},
+    {"date": "2026-11-06", "text": "Went shopping with mom for Diwali and the shops were so crowded, but I enjoyed picking out new clothes.", "mood": "Excited", "habits": ["went out", "walked"]},
+    {"date": "2026-11-07", "text": "Woke up with a headache and felt low for no clear reason. Spent most of the day in bed with the rain outside.", "mood": "Sad", "habits": ["took a nap", "stayed at home"]},
+    {"date": "2026-11-08", "text": "Diwali! Woke up early, oil bath, new clothes, and sweets from the whole family. A little noisy outside but a really good day.", "mood": "Excited", "habits": ["met family", "went out"]},
+    {"date": "2026-11-09", "text": "Back to the usual routine after the holiday. Class was boring, but I got a few things done in the evening.", "mood": "Normal", "habits": ["exercised", "studied"]},
+    {"date": "2026-11-10", "text": "Missed the bus and had to wait nearly 40 minutes in the rain. Reached class late and the whole day felt off.", "mood": "Sad", "habits": ["read"]},
+    {"date": "2026-11-11", "text": "Stayed up late revising for the test, and I'm so sleepy that I could not focus in class today.", "mood": "Tired", "habits": ["studied", "slept late"]},
+    {"date": "2026-11-12", "text": "The test went okay, better than I feared. Treated myself to dosa and filter coffee with friends after.", "mood": "Happy", "habits": ["met friends", "went out"]},
+    {"date": "2026-11-13", "text": "Spent the day learning something new online and I finally understood a topic that confused me for weeks.", "mood": "Excited", "habits": ["learned something new", "coded"]},
+    {"date": "2026-11-14", "text": "Quiet Saturday. Helped mom clean the house, watched a movie in the evening and ate too much.", "mood": "Happy", "habits": ["cleaned my room", "watched a movie"]},
+    {"date": "2026-11-15", "text": "Cyclone warning on the news, so everyone is worried about the rain. Stayed home, charged all the devices and stocked up on candles.", "mood": "Stressed", "habits": ["stayed at home", "read"]},
+    {"date": "2026-11-17", "text": "Nothing special today. Roads were waterlogged near the bus stop, so I took the long way, and I finished my assignment in the evening.", "mood": "Normal", "habits": ["studied", "drank water"]},
+    {"date": "2026-11-19", "text": "Assignment deadline is tomorrow and the Wi-Fi keeps dropping. Spent half the night fixing things at the last minute.", "mood": "Stressed", "habits": ["worked on project", "skipped dinner"]},
+    {"date": "2026-11-21", "text": "Submitted everything and slept for most of the afternoon. Evening walk near the beach with my cousin felt so peaceful.", "mood": "Happy", "habits": ["took a nap", "walked", "met family"]},
+    {"date": "2026-11-25", "text": "Felt a bit lonely today because my friends were busy. Called my sister and talked for an hour, and that helped a lot.", "mood": "Sad", "habits": ["called family", "walked"]},
+    {"date": "2026-11-29", "text": "Went to the book fair with a friend and bought two books I didn't plan on. Excited to start reading tonight.", "mood": "Excited", "habits": ["went out", "read"]}
 ]
