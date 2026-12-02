@@ -1,0 +1,7 @@
+[
+    {"date": "2026-01-01", "text": "Started the year with a long walk and felt great.", "mood": "Happy", "habits": ["walked", "read"]},
+    {"date": "2026-01-02", "text": "Busy day at work, felt a bit overwhelmed.", "mood": "Stressed", "habits": ["worked"]},
+    {"date": "2026-01-03", "text": "Slept in and had a quiet, ordinary day.", "mood": "Normal", "habits": ["cooked", "read"]},
+    {"date": "2026-01-04", "text": "Tried a new recipe and it turned out amazing.", "mood": "Excited", "habits": ["cooked", "exercised"]},
+    {"date": "2026-01-05", "text": "Long commute left me exhausted.", "mood": "Tired", "habits": ["studied"]}
+]
